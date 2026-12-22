@@ -9,9 +9,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=miladkmla5508&label=Profile%20views&color=0e75b6&style=flat" alt="miladkmla5508" /> </p>
 
-- 🔭 I’m currently working on **cutting-edge AI technologies (ML, DL, and RL) 🤖🧠👾**, incorporating insights from **graph theory, spatiotemporal reasoning, Bayesian and causal inference, evolutionary intelligence, and quantum computing** to address real-world challenges across **medicine 💊, transportation 🚍, and especially finance-oriented tasks💰**.
+- 🔭 I’m currently working on **cutting-edge AI technologies (ML, DL, and RL) 🤖🧠👾**, incorporating insights from **graph theory, spatiotemporal reasoning, Bayesian and causal inference, evolutionary intelligence, and quantum computing** to address real-world challenges in **finance-oriented tasks💰**.
 
-- 🕵️‍♂️ I work with large-scale data 🗂️, including **EEG signals ﮩـﮩﮩ٨ـ🧠ﮩ٨ـﮩﮩ٨ـ and MRI-based neuroimaging ☢️** to understand neurological 🧑‍⚕️ functionality, **traffic data** 🚦 to assess transportation and logistics 🚍 capacity, **brokers’ multi-granularity Bids-Asks in limit order books** to design trading strategies and alpha generation 📊📉, and **multi-layer on-chain metrics** ⛓️ to track ilicit transactions 👥⇄ and whale 🐋 wallets activity in blockchain 🌐.
+- 🕵️‍♂️ I work with large-scale multimodal financial data 🗂️ — 📝 text, 🖼️ images, 🎧 audio, and 📊 tabular records, spanning raw and structured representations — across two application areas: brokers' multi-granularity bid–ask data in limit order books, for trading-strategy design and alpha generation 📈📉; and multi-layer on-chain metrics ⛓️, for detecting illicit transactions 👥⇄ and whale 🐋 wallet activity in blockchain 🌐.
 
 - 💡 I am actively working in the **Computer Vision field 🖼️**, focusing on **chart pattern recognition 📈** and **feature–target–model regime-tuning frameworks 👨🏼‍🔧** for **algorithmic trading assistants** that support **investment decision-making 💱**.
 
