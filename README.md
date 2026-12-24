@@ -9,7 +9,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=miladkmla5508&label=Profile%20views&color=0e75b6&style=flat" alt="miladkmla5508" /> </p>
 
-- 🔭 I’m currently working on **cutting-edge AI technologies (ML, DL, and RL) 🤖🧠👾**, incorporating insights from **⏳ time-series analysis, 🕸️ graph theory, 🌐 spatiotemporal reasoning, 🎲 Bayesian and causal inference, 🧬 evolutionary intelligence, ⚛️ quantum computing, and 🤖 LLMs and agentic AI** to address real-world challenges in **Finance💰**.
+- 🔭 I’m currently working on **cutting-edge AI technologies (ML, DL, and RL) 🤖🧠👾**, incorporating insights from **🕸️ graph theory, 🌐 spatiotemporal reasoning, 🎲 Bayesian and causal inference, 🧬 evolutionary intelligence, ⚛️ quantum computing, and 🤖 LLMs and agentic AI** to address practical and real-world challenges in **Finance💰**.
 
 - 🕵️‍♂️ I work with large-scale multimodal financial data 🗂️, including 📝 text, 🖼️ images, 🎧 audio, and 📊 tabular records, spanning unstructured and structured representations across two application areas: brokers' multi-granularity bid–ask data in limit order books, for trading-strategy design and alpha generation 📈📉; and multi-layer on-chain metrics ⛓️, for detecting illicit transactions 👥⇄ and whale 🐋 wallet activity in blockchain 🌐.
 
