@@ -11,7 +11,7 @@
 
 - 🔭 I’m currently working on **cutting-edge AI technologies (ML, DL, and RL) 🤖🧠👾**, incorporating insights from **⏳ Time-Series Analysis, 🕸️ Graph Theory, 🌐 SpatioTemporal Reasoning, 🎲 Bayesian and Causal Inference, 🧬 Evolutionary Intelligence, ⚛️ Quantum Computing, and 🤖 LLMs and agentic AI** to address practical and real-world challenges in **Finance 💰**.
 
-- 🕵️‍♂️ I work with large-scale multimodal financial data 🗂️, including **📝 Text, 🖼️ Images, 🎧 Audio, and 📊 Tabular Records**, spanning unstructured and structured representations across two application areas: brokers' multi-granularity bid–ask data in **Limit Order Books, for trading-strategy design and Alpha Generation 📈📉**; and multi-layer off- and on-chain metrics ⛓️, for detecting not only **Illicit Transactions 👥⇄ but also Smart-Money Footprints** 🐾 in Centralized and Decentralized ecosystems 🌐.
+- 🕵️‍♂️ I work with large-scale multimodal financial data 🗂️, including **📝 Text, 🖼️ Images, 🎧 Audio, and 📊 Tabular Records**, spanning unstructured and structured representations across two application areas: brokers' multi-granularity bid–ask data in **Limit Order Books  for Trading Strategy Design and Alpha Generation 📈📉**; and multi-layer off- and on-chain metrics ⛓️, for tracing not only **Illicit Transactions 👥⇄ but also Smart-Money Footprints** 🐾 in Centralized and Decentralized ecosystems 🌐.
 
 - 💡 I am actively working in the **Computer Vision field 🖼️**, focusing on **Chart Pattern Recognition 📈** and **Feature–Target–Model Regime-Tuned frameworks 👨🏼‍🔧** for **Algorithmic Trading Assistants** that support **investment decision-making 💱**.
 
